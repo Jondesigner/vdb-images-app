@@ -1,4 +1,25 @@
 {
   "app": "Images Produits",
-  "channels": {}
+  "channels": {
+    "test": {
+      "version": "1.0.0",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.0.0/ImagesProduits-1.0.0.dmg",
+      "notes": "Première version\nAccueil et premier lancement\nAvis depuis l'app",
+      "date": "2026-12-02"
+    },
+    "equipe": {
+      "version": "1.0.0",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.0.0/ImagesProduits-1.0.0.dmg",
+      "notes": "Première version\nAccueil et premier lancement\nAvis depuis l'app",
+      "date": "2026-12-02"
+    }
+  },
+  "history": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.0.0/ImagesProduits-1.0.0.dmg",
+      "notes": "Première version\nAccueil et premier lancement\nAvis depuis l'app",
+      "date": "2026-12-02"
+    }
+  ]
 }
