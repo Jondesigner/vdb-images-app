@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Images Produits pour Mac</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#E90324;--brand-h:#C8021F;--ink:#1D1D1F;--muted:#6B6B70;--bg:#F5F5F7;--card:#fff;--line:#E4E4E8;--soft:#FDE8EB;--red-text:#9E0018;--sunk:#F2F2F4}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#F2F2F4;--muted:#A3A3AB;--bg:#111113;--card:#1B1B1E;--line:#2D2D32;--soft:rgba(233,3,36,.18);--red-text:#FF8A99;--sunk:#26262A}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+.wrap{max-width:880px;margin:0 auto;padding:56px 16px 80px}
+.logo{width:76px;height:76px;border-radius:20px;background:var(--brand);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(233,3,36,.35)}
+h1{font-size:clamp(32px,6vw,48px);letter-spacing:-.03em;margin:22px 0 6px;line-height:1.05}
+.lead{font-size:18px;color:var(--muted);margin:0 0 28px;max-width:600px}
+.dl{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:999px;background:var(--brand);color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 10px 24px rgba(233,3,36,.3);transition:background .15s,transform .15s}
+.dl:hover{background:var(--brand-h);transform:translateY(-1px)}
+.meta{margin-top:12px;font-size:13px;color:var(--muted)}
+.card{background:var(--card);border-radius:18px;box-shadow:0 1px 2px rgba(0,0,0,.05),0 0 0 1px var(--line);padding:24px;margin-top:22px}
+h2{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.step{background:var(--sunk);border-radius:14px;padding:18px}
+.n{width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.step b{display:block;margin-bottom:4px}
+.step p{margin:0;font-size:14px;color:var(--muted)}
+.notes{white-space:pre-line;font-size:15px}
+code{font-size:13px;background:var(--sunk);padding:2px 6px;border-radius:6px}
+details{margin-top:14px;font-size:14px;color:var(--muted)}
+summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.foot{margin-top:36px;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/></svg></div>
+  <h1>Images Produits</h1>
+  <p class="lead">Trouve les images d’un produit à partir de son EAN, les trie, les renomme par Codic et les prépare pour le site Vanden Borre.</p>
+  <a class="dl" id="dl" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span id="dl-label">Télécharger pour Mac</span></a>
+  <div class="meta" id="meta">Mac avec puce Apple (M1 ou plus récent) · macOS 13 ou plus récent</div>
+
+  <div class="card">
+    <h2>Installer en 3 étapes</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><b>Ouvre le fichier téléchargé</b><p>Glisse <b>Images Produits</b> dans le dossier <b>Applications</b>.</p></div>
+      <div class="step"><div class="n">2</div><b>Ouvre l’app une première fois</b><p>Le Mac dit qu’il ne peut pas vérifier l’app : clique sur <b>OK</b> (c’est normal, l’app est interne à Vanden Borre).</p></div>
+      <div class="step"><div class="n">3</div><b>Autorise-la</b><p><b>Réglages Système › Confidentialité et sécurité</b>, tout en bas : <b>Ouvrir quand même</b>, puis ton mot de passe. C’est fait pour de bon.</p></div>
+    </div>
+    <details><summary>À chaque mise à jour</summary><p>Télécharge la nouvelle version, remplace l’ancienne dans Applications, et refais l’étape 3. Tes réglages, tes clés et tes images sont gardés.</p></details>
+    <details><summary>Ça ne marche toujours pas ?</summary><p>Ouvre l’app <b>Terminal</b>, colle cette ligne puis appuie sur Entrée :<br><code>xattr -dr com.apple.quarantine "/Applications/Images Produits.app"</code></p></details>
+  </div>
+
+  <div class="card" id="notes-card" style="display:none">
+    <h2>Quoi de neuf dans la <span id="nv"></span> ?</h2>
+    <div class="notes" id="notes"></div>
+  </div>
+  <p class="foot">Usage interne Vanden Borre. Un souci ou une idée ? Bouton « Donner un avis » dans l’app.</p>
+</div>
+<script>
+fetch('latest.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+  const e = (d.channels || {}).equipe;
+  if (!e) { document.getElementById('dl-label').textContent = 'Bientôt disponible'; return; }
+  document.getElementById('dl').href = e.url;
+  document.getElementById('dl-label').textContent = 'Télécharger la version ' + e.version;
+  document.getElementById('meta').textContent = 'Version ' + e.version + (e.date ? ' · ' + new Date(e.date).toLocaleDateString('fr-BE', { day: 'numeric', month: 'long', year: 'numeric' }) : '') + ' · Mac avec puce Apple · macOS 13 ou plus récent';
+  if (e.notes) { document.getElementById('notes-card').style.display = 'block'; document.getElementById('nv').textContent = e.version; document.getElementById('notes').textContent = e.notes; }
+}).catch(() => {});
+</script>
+</body>
+</html>
