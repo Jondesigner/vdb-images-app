@@ -25,11 +25,21 @@ h2{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
 .step{background:var(--sunk);border-radius:14px;padding:18px}
 .n{width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
 .step b{display:block;margin-bottom:4px}
+.step p b{display:inline;margin:0}
 .step p{margin:0;font-size:14px;color:var(--muted)}
-.notes{white-space:pre-line;font-size:15px}
 code{font-size:13px;background:var(--sunk);padding:2px 6px;border-radius:6px}
 details{margin-top:14px;font-size:14px;color:var(--muted)}
 summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.hist{list-style:none;margin:14px 0 0;padding:0}
+.hist>li{padding:14px 0;border-top:1px solid var(--line)}
+.hist>li:first-child{border-top:0;padding-top:4px}
+.hv{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.hv b{font-size:16px}
+.hv span{font-size:13px;color:var(--muted)}
+.hv a{margin-left:auto;font-size:13px;font-weight:700;color:var(--brand);text-decoration:none}
+.hv a:hover{text-decoration:underline}
+.hn{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--ink)}
+.cur{display:inline-block;font-size:11px;font-weight:800;color:var(--red-text);background:var(--soft);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:1px}
 .foot{margin-top:36px;font-size:12px;color:var(--muted)}
 </style>
 </head>
@@ -52,9 +62,9 @@ summary{cursor:pointer;font-weight:700;color:var(--ink)}
     <details><summary>Ça ne marche toujours pas ?</summary><p>Ouvre l’app <b>Terminal</b>, colle cette ligne puis appuie sur Entrée :<br><code>xattr -dr com.apple.quarantine "/Applications/Images Produits.app"</code></p></details>
   </div>
 
-  <div class="card" id="notes-card" style="display:none">
-    <h2>Quoi de neuf dans la <span id="nv"></span> ?</h2>
-    <div class="notes" id="notes"></div>
+  <div class="card" id="hist-card" style="display:none">
+    <h2>Historique des versions</h2>
+    <ul class="hist" id="hist"></ul>
   </div>
   <p class="foot">Usage interne Vanden Borre. Un souci ou une idée ? Bouton « Donner un avis » dans l’app.</p>
 </div>
@@ -65,7 +75,25 @@ fetch('latest.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
   document.getElementById('dl').href = e.url;
   document.getElementById('dl-label').textContent = 'Télécharger la version ' + e.version;
   document.getElementById('meta').textContent = 'Version ' + e.version + (e.date ? ' · ' + new Date(e.date).toLocaleDateString('fr-BE', { day: 'numeric', month: 'long', year: 'numeric' }) : '') + ' · Mac avec puce Apple · macOS 13 ou plus récent';
-  if (e.notes) { document.getElementById('notes-card').style.display = 'block'; document.getElementById('nv').textContent = e.version; document.getElementById('notes').textContent = e.notes; }
+  const list = Array.isArray(d.history) ? d.history : [];
+  if (list.length) {
+    const ul = document.getElementById('hist');
+    const fmt = x => x ? new Date(x).toLocaleDateString('fr-BE', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+    list.forEach(h => {
+      const li = document.createElement('li');
+      const head = document.createElement('div'); head.className = 'hv';
+      const b = document.createElement('b'); b.textContent = 'Version ' + h.version;
+      if (h.version === e.version) { const c = document.createElement('i'); c.className = 'cur'; c.style.fontStyle = 'normal'; c.textContent = 'actuelle'; b.appendChild(c); }
+      const dt = document.createElement('span'); dt.textContent = fmt(h.date);
+      head.append(b, dt);
+      if (h.url && /^https:\/\/github\.com\//.test(h.url)) { const a = document.createElement('a'); a.href = h.url; a.textContent = 'Télécharger'; head.appendChild(a); }
+      li.appendChild(head);
+      const lines = String(h.notes || '').split('\n').map(x => x.trim()).filter(Boolean);
+      if (lines.length) { const n = document.createElement('ul'); n.className = 'hn'; lines.forEach(t => { const l = document.createElement('li'); l.textContent = t; n.appendChild(l); }); li.appendChild(n); }
+      ul.appendChild(li);
+    });
+    document.getElementById('hist-card').style.display = 'block';
+  }
 }).catch(() => {});
 </script>
 </body>
