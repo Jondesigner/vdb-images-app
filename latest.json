@@ -2,10 +2,10 @@
   "app": "Images Produits",
   "channels": {
     "test": {
-      "version": "1.1.0",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.1.0/ImagesProduits-1.1.0.dmg",
-      "notes": "IA au choix : Claude, OpenAI, Gemini, Mammouth ou Ollama (local, gratuit)\nL'IA utilisée est indiquée sur chaque résultat",
-      "date": "2026-12-02"
+      "version": "1.2.0",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.2.0/ImagesProduits-1.2.0.dmg",
+      "notes": "Bibliothèque : poubelle (touche ⌫) pour retirer une image, récupérable dans Rejetées, numéros resserrés\nPivoter, renommer tout un produit (Donner le Codic), copier une image vers un autre Codic\nPlein écran avec zoom en cliquant sur l'aperçu\nEn-tête des filtres toujours accessible en descendant\nLot : Pause / Reprendre / Arrêter, notification avec son à la fin\nIcône dans la barre des menus : progression, EAN copié, raccourcis\nDétourage avec Photoshop\nNouvelle recherche sur un produit déjà fait : rien n'est écrasé, tag Doublon possible\nTaille minimale des images réglable\nCaptures d'écran dans les avis\nCorrections : erreur 500 de la Bibliothèque, sécurité",
+      "date": "2026-12-03"
     },
     "equipe": {
       "version": "1.1.0",
@@ -15,6 +15,12 @@
     }
   },
   "history": [
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.2.0/ImagesProduits-1.2.0.dmg",
+      "notes": "Bibliothèque : poubelle (touche ⌫) pour retirer une image, récupérable dans Rejetées, numéros resserrés\nPivoter, renommer tout un produit (Donner le Codic), copier une image vers un autre Codic\nPlein écran avec zoom en cliquant sur l'aperçu\nEn-tête des filtres toujours accessible en descendant\nLot : Pause / Reprendre / Arrêter, notification avec son à la fin\nIcône dans la barre des menus : progression, EAN copié, raccourcis\nDétourage avec Photoshop\nNouvelle recherche sur un produit déjà fait : rien n'est écrasé, tag Doublon possible\nTaille minimale des images réglable\nCaptures d'écran dans les avis\nCorrections : erreur 500 de la Bibliothèque, sécurité",
+      "date": "2026-12-03"
+    },
     {
       "version": "1.1.0",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.1.0/ImagesProduits-1.1.0.dmg",
