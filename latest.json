@@ -2,9 +2,9 @@
   "app": "Images Produits",
   "channels": {
     "test": {
-      "version": "1.4.2.1",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.2.1/ImagesProduits-1.4.2.1.dmg",
-      "notes": "Les originaux ne sont plus jamais écrasés (une image déjà traitée sans original est signalée), guide de taille TV (écran avec flèche) proposé pour tout produit et ajouté à la fin des images, logo processeur proposé pour tout produit, Pivoter en bouton rond dans l’aperçu, boutons d’actions plus fins, recherche EAN animée.",
+      "version": "1.4.2.2",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.2.2/ImagesProduits-1.4.2.2.dmg",
+      "notes": "Nouvel onglet « Guide » : guide d’utilisation et raccourcis\nAvis de bug : les infos techniques (fin du journal de l’app) sont jointes pour corriger plus vite\nOptimisation du code",
       "date": "2026-12-04"
     },
     "equipe": {
@@ -15,6 +15,13 @@
     }
   },
   "history": [
+    {
+      "version": "1.4.2.2",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.2.2/ImagesProduits-1.4.2.2.dmg",
+      "notes": "Nouvel onglet « Guide » : guide d’utilisation et raccourcis\nAvis de bug : les infos techniques (fin du journal de l’app) sont jointes pour corriger plus vite\nOptimisation du code",
+      "date": "2026-12-04",
+      "test": true
+    },
     {
       "version": "1.4.2.1",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.2.1/ImagesProduits-1.4.2.1.dmg",
