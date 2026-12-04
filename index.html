@@ -86,8 +86,11 @@ fetch('latest.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
       const li = document.createElement('li');
       const head = document.createElement('div'); head.className = 'hv';
       const b = document.createElement('b'); b.textContent = 'Version ' + h.version;
+      const NON_CONCLUANT = ['1.4.2'];   // versions test écartées (bug trouvé au test) : à compléter si besoin
       const isTest = h.test === true || vcmp(h.version, e.version) > 0;
-      if (isTest) { const t = document.createElement('i'); t.className = 'tst'; t.style.fontStyle = 'normal'; t.textContent = 'en test'; b.appendChild(t); }
+      // newer than the team version = still being tested ; older but never sent to the team = replaced by a later one
+      const label = vcmp(h.version, e.version) > 0 ? 'en test' : (NON_CONCLUANT.includes(h.version) ? 'test non concluant' : 'non diffusée');
+      if (isTest) { const t = document.createElement('i'); t.className = 'tst'; t.style.fontStyle = 'normal'; t.textContent = label; b.appendChild(t); }
       if (h.version === e.version) { const c = document.createElement('i'); c.className = 'cur'; c.style.fontStyle = 'normal'; c.textContent = 'actuelle'; b.appendChild(c); }
       const dt = document.createElement('span'); dt.textContent = fmt(h.date);
       head.append(b, dt);

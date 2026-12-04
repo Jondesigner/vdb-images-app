@@ -8,9 +8,9 @@
       "date": "2026-12-04"
     },
     "equipe": {
-      "version": "1.4.0",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.0/ImagesProduits-1.4.0.dmg",
-      "notes": "En-tête pleine largeur et barre d’outils compacte\nDétourage en un clic avec moteur mémorisé\nPlein écran côte à côte\nInterrupteur Original/Retouchée uniforme",
+      "version": "1.4.2.1",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.2.1/ImagesProduits-1.4.2.1.dmg",
+      "notes": "Les originaux ne sont plus jamais écrasés (une image déjà traitée sans original est signalée), guide de taille TV (écran avec flèche) proposé pour tout produit et ajouté à la fin des images, logo processeur proposé pour tout produit, Pivoter en bouton rond dans l’aperçu, boutons d’actions plus fins, recherche EAN animée.",
       "date": "2026-12-04"
     }
   },
@@ -19,8 +19,7 @@
       "version": "1.4.2.1",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.2.1/ImagesProduits-1.4.2.1.dmg",
       "notes": "Les originaux ne sont plus jamais écrasés (une image déjà traitée sans original est signalée), guide de taille TV (écran avec flèche) proposé pour tout produit et ajouté à la fin des images, logo processeur proposé pour tout produit, Pivoter en bouton rond dans l’aperçu, boutons d’actions plus fins, recherche EAN animée.",
-      "date": "2026-12-04",
-      "test": true
+      "date": "2026-12-04"
     },
     {
       "version": "1.4.2",
