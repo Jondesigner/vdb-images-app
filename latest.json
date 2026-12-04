@@ -8,13 +8,19 @@
       "date": "2026-12-04"
     },
     "equipe": {
-      "version": "1.3.1",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.3.1/ImagesProduits-1.3.1.dmg",
-      "notes": "Bibliothèque : en-tête toujours compact, plus de saut au défilement ; filtres, regroupement et vue dans « Filtres et options »\nInterrupteur Original / Retouchée (touche B)\nOnglet Feedback : donner un avis et suivre les réponses au même endroit\nTextes des avis affichés en entier",
+      "version": "1.4.0",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.0/ImagesProduits-1.4.0.dmg",
+      "notes": "En-tête pleine largeur et barre d’outils compacte\nDétourage en un clic avec moteur mémorisé\nPlein écran côte à côte\nInterrupteur Original/Retouchée uniforme",
       "date": "2026-12-04"
     }
   },
   "history": [
+    {
+      "version": "1.4.0",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.0/ImagesProduits-1.4.0.dmg",
+      "notes": "En-tête pleine largeur et barre d’outils compacte\nDétourage en un clic avec moteur mémorisé\nPlein écran côte à côte\nInterrupteur Original/Retouchée uniforme",
+      "date": "2026-12-04"
+    },
     {
       "version": "1.3.1",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.3.1/ImagesProduits-1.3.1.dmg",
