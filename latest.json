@@ -10,12 +10,12 @@
       "size": 216775010
     },
     "equipe": {
-      "version": "1.5.1.1",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.1.1/ProductImagesStudio-1.5.1.1.dmg",
-      "notes": "Sources : sites exclus (vandenborre.be, coolblue.be) et sites fiables cherchés en premier (krefel.be, mediamarkt.be), réglables dans Réglages › Sources\nQuota IA épuisé : la recherche se met en pause et propose de changer d’IA, de reprendre ou de continuer avec Icecat seulement (tag « Sans infos IA »)\nBibliothèque : « Relancer la recherche » sur un produit\nDimensions affichées sur toutes les vignettes\nExport : format actuel, JPG ou PNG, et filtre « Exportées »",
+      "version": "1.5.2",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2/ProductImagesStudio-1.5.2.dmg",
+      "notes": "Apprentissage des sources : l’app retient quels sites donnent de bonnes images pour chaque catégorie et les cherche en premier (ou les écarte), réglable dans Réglages › Sources\nGuide de taille laptop (11-12, 13-14, 15-16 et 17 pouces)\nBibliothèque plus légère : Tout sélectionner, Renommer et Relancer la recherche apparaissent au survol, tags masquables (Filtres et options › Tags)\nProduct Images Studio en haut à gauche",
       "date": "2026-12-07",
-      "sha256": "7848b3ee6e2b32d29ba44c642cb9f2945c7eaa27fa78680f57bb683f8f7a5b29",
-      "size": 215159020
+      "sha256": "d3f7cc4d989af69ae480e0e6df0112f61fd4e8d1675fa69bdd7061703d69c890",
+      "size": 216775010
     }
   },
   "history": [
@@ -25,8 +25,7 @@
       "notes": "Apprentissage des sources : l’app retient quels sites donnent de bonnes images pour chaque catégorie et les cherche en premier (ou les écarte), réglable dans Réglages › Sources\nGuide de taille laptop (11-12, 13-14, 15-16 et 17 pouces)\nBibliothèque plus légère : Tout sélectionner, Renommer et Relancer la recherche apparaissent au survol, tags masquables (Filtres et options › Tags)\nProduct Images Studio en haut à gauche",
       "date": "2026-12-07",
       "sha256": "d3f7cc4d989af69ae480e0e6df0112f61fd4e8d1675fa69bdd7061703d69c890",
-      "size": 216775010,
-      "test": true
+      "size": 216775010
     },
     {
       "version": "1.5.1.1",
