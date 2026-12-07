@@ -8,10 +8,10 @@
       "date": "2026-12-07"
     },
     "equipe": {
-      "version": "1.4.2.2",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.4.2.2/ImagesProduits-1.4.2.2.dmg",
-      "notes": "Nouvel onglet « Guide » : guide d’utilisation et raccourcis\nAvis de bug : les infos techniques (fin du journal de l’app) sont jointes pour corriger plus vite\nOptimisation du code",
-      "date": "2026-12-04"
+      "version": "1.5.0",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.0/ImagesProduits-1.5.0.dmg",
+      "notes": "Upload (étape 3) : envoi des images en JPG vers le dossier Batch du serveur, avec contrôle des alertes, choix en cas de doublon, progression et temps restant, puis rangement de la bibliothèque dans un dossier daté\nExporter : crée un dossier daté « AAAAMMJJ-HHMM - Export » visible dans le menu Bibliothèques\nDupliquer : bouton rond dans l’aperçu, à côté de Pivoter\nRéglages › Upload : serveur, dossier et doublons",
+      "date": "2026-12-07"
     }
   },
   "history": [
@@ -19,8 +19,7 @@
       "version": "1.5.0",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.0/ImagesProduits-1.5.0.dmg",
       "notes": "Upload (étape 3) : envoi des images en JPG vers le dossier Batch du serveur, avec contrôle des alertes, choix en cas de doublon, progression et temps restant, puis rangement de la bibliothèque dans un dossier daté\nExporter : crée un dossier daté « AAAAMMJJ-HHMM - Export » visible dans le menu Bibliothèques\nDupliquer : bouton rond dans l’aperçu, à côté de Pivoter\nRéglages › Upload : serveur, dossier et doublons",
-      "date": "2026-12-07",
-      "test": true
+      "date": "2026-12-07"
     },
     {
       "version": "1.4.2.2",
