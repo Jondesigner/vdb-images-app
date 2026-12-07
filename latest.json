@@ -10,12 +10,12 @@
       "size": 215627260
     },
     "equipe": {
-      "version": "1.5.2",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2/ProductImagesStudio-1.5.2.dmg",
-      "notes": "Apprentissage des sources : l’app retient quels sites donnent de bonnes images pour chaque catégorie et les cherche en premier (ou les écarte), réglable dans Réglages › Sources\nGuide de taille laptop (11-12, 13-14, 15-16 et 17 pouces)\nBibliothèque plus légère : Tout sélectionner, Renommer et Relancer la recherche apparaissent au survol, tags masquables (Filtres et options › Tags)\nProduct Images Studio en haut à gauche",
+      "version": "1.5.2.1",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.1/ProductImagesStudio-1.5.2.1.dmg",
+      "notes": "Optimisation du code : l'app est plus rapide sur les grosses bibliothèques (taille TV, taille laptop, Relancer la recherche, Upload)\nLes erreurs discrètes sont maintenant notées dans le journal de l'app, pour les corriger plus vite\nNouveau sur l'accueil : le compteur d'images traitées et du temps gagné",
       "date": "2026-12-07",
-      "sha256": "d3f7cc4d989af69ae480e0e6df0112f61fd4e8d1675fa69bdd7061703d69c890",
-      "size": 216775010
+      "sha256": "f639740dfdde803e74a837c446a76ae753817cd6558d796c3e6474769349715e",
+      "size": 215627260
     }
   },
   "history": [
@@ -25,8 +25,7 @@
       "notes": "Optimisation du code : l'app est plus rapide sur les grosses bibliothèques (taille TV, taille laptop, Relancer la recherche, Upload)\nLes erreurs discrètes sont maintenant notées dans le journal de l'app, pour les corriger plus vite\nNouveau sur l'accueil : le compteur d'images traitées et du temps gagné",
       "date": "2026-12-07",
       "sha256": "f639740dfdde803e74a837c446a76ae753817cd6558d796c3e6474769349715e",
-      "size": 215627260,
-      "test": true
+      "size": 215627260
     },
     {
       "version": "1.5.2",
