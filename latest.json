@@ -10,10 +10,12 @@
       "size": 208762385
     },
     "equipe": {
-      "version": "1.5.0",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.0/ImagesProduits-1.5.0.dmg",
-      "notes": "Upload (étape 3) : envoi des images en JPG vers le dossier Batch du serveur, avec contrôle des alertes, choix en cas de doublon, progression et temps restant, puis rangement de la bibliothèque dans un dossier daté\nExporter : crée un dossier daté « AAAAMMJJ-HHMM - Export » visible dans le menu Bibliothèques\nDupliquer : bouton rond dans l’aperçu, à côté de Pivoter\nRéglages › Upload : serveur, dossier et doublons",
-      "date": "2026-12-07"
+      "version": "1.5.1",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.1/ProductImagesStudio-1.5.1.dmg",
+      "notes": "Nouveau nom : Product Images Studio (une bande propose de mettre l’ancienne app à la corbeille)\nMises à jour intégrées : à partir de la prochaine version, un clic sur « Mettre à jour » et l’app se met à jour seule\nMicrosoft Foundry disponible comme IA d’analyse (Réglages › IA)\nMenu de gauche avec icônes, repliable en barre (⌘ B)\nUpload : rien d’autre que les JPG n’arrive sur le serveur\nLogo sur l’accueil",
+      "date": "2026-12-07",
+      "sha256": "f503fad758a1cb28099030738401697ea20cc9dc496ca7be26570f5a283abf8e",
+      "size": 208762385
     }
   },
   "history": [
@@ -23,8 +25,7 @@
       "notes": "Nouveau nom : Product Images Studio (une bande propose de mettre l’ancienne app à la corbeille)\nMises à jour intégrées : à partir de la prochaine version, un clic sur « Mettre à jour » et l’app se met à jour seule\nMicrosoft Foundry disponible comme IA d’analyse (Réglages › IA)\nMenu de gauche avec icônes, repliable en barre (⌘ B)\nUpload : rien d’autre que les JPG n’arrive sur le serveur\nLogo sur l’accueil",
       "date": "2026-12-07",
       "sha256": "f503fad758a1cb28099030738401697ea20cc9dc496ca7be26570f5a283abf8e",
-      "size": 208762385,
-      "test": true
+      "size": 208762385
     },
     {
       "version": "1.5.0",
