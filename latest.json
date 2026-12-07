@@ -10,12 +10,12 @@
       "size": 215159020
     },
     "equipe": {
-      "version": "1.5.1",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.1/ProductImagesStudio-1.5.1.dmg",
-      "notes": "Nouveau nom : Product Images Studio (une bande propose de mettre l’ancienne app à la corbeille)\nMises à jour intégrées : à partir de la prochaine version, un clic sur « Mettre à jour » et l’app se met à jour seule\nMicrosoft Foundry disponible comme IA d’analyse (Réglages › IA)\nMenu de gauche avec icônes, repliable en barre (⌘ B)\nUpload : rien d’autre que les JPG n’arrive sur le serveur\nLogo sur l’accueil",
+      "version": "1.5.1.1",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.1.1/ProductImagesStudio-1.5.1.1.dmg",
+      "notes": "Sources : sites exclus (vandenborre.be, coolblue.be) et sites fiables cherchés en premier (krefel.be, mediamarkt.be), réglables dans Réglages › Sources\nQuota IA épuisé : la recherche se met en pause et propose de changer d’IA, de reprendre ou de continuer avec Icecat seulement (tag « Sans infos IA »)\nBibliothèque : « Relancer la recherche » sur un produit\nDimensions affichées sur toutes les vignettes\nExport : format actuel, JPG ou PNG, et filtre « Exportées »",
       "date": "2026-12-07",
-      "sha256": "f503fad758a1cb28099030738401697ea20cc9dc496ca7be26570f5a283abf8e",
-      "size": 208762385
+      "sha256": "7848b3ee6e2b32d29ba44c642cb9f2945c7eaa27fa78680f57bb683f8f7a5b29",
+      "size": 215159020
     }
   },
   "history": [
@@ -25,8 +25,7 @@
       "notes": "Sources : sites exclus (vandenborre.be, coolblue.be) et sites fiables cherchés en premier (krefel.be, mediamarkt.be), réglables dans Réglages › Sources\nQuota IA épuisé : la recherche se met en pause et propose de changer d’IA, de reprendre ou de continuer avec Icecat seulement (tag « Sans infos IA »)\nBibliothèque : « Relancer la recherche » sur un produit\nDimensions affichées sur toutes les vignettes\nExport : format actuel, JPG ou PNG, et filtre « Exportées »",
       "date": "2026-12-07",
       "sha256": "7848b3ee6e2b32d29ba44c642cb9f2945c7eaa27fa78680f57bb683f8f7a5b29",
-      "size": 215159020,
-      "test": true
+      "size": 215159020
     },
     {
       "version": "1.5.1",
