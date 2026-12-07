@@ -43,6 +43,7 @@ summary{cursor:pointer;font-weight:700;color:var(--ink)}
 .tst{display:inline-block;font-size:11px;font-weight:800;color:var(--muted);background:var(--line);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:1px}
 .cur{display:inline-block;font-size:11px;font-weight:800;color:var(--red-text);background:var(--soft);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:1px}
 .foot{margin-top:36px;font-size:12px;color:var(--muted)}
+.foot.credit{margin-top:6px;opacity:.75}
 </style>
 </head>
 <body>
@@ -69,6 +70,7 @@ summary{cursor:pointer;font-weight:700;color:var(--ink)}
     <ul class="hist" id="hist"></ul>
   </div>
   <p class="foot">Usage interne Vanden Borre. Un souci ou une idée ? Bouton « Donner un avis » dans l’app.</p>
+  <p class="foot credit">Développé par Jonathan Lapierre</p>
 </div>
 <script>
 const vcmp = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); } return 0; };
