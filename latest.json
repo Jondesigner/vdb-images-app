@@ -2,23 +2,31 @@
   "app": "Images Produits",
   "channels": {
     "test": {
-      "version": "1.5.2.2",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.2/ProductImagesStudio-1.5.2.2.dmg",
-      "notes": "Images Icecat en haute résolution : toutes les images, plus seulement la principale\nAu lancement d'une recherche, choisis où ranger les images : une bibliothèque, une nouvelle bibliothèque à nommer, ou la reprise du lot arrêté\nRelancer la recherche fait une recherche complète en meilleure qualité : une image brute moins nette est remplacée (ou gardée, au choix), une image traitée n'est jamais touchée\nLogo processeur : même taille à l'écran, que l'image soit en largeur ou en hauteur",
+      "version": "1.5.2.3",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.3/ProductImagesStudio-1.5.2.3.dmg",
+      "notes": "Relancer la recherche : l'avancement s'affiche directement dans l'en-tête du produit (en attente, en cours, résultat), et les nouvelles images clignotent à leur arrivée\nDétourage, logo, recadrage… : chaque image montre où elle en est (en cours, faite)\nLe suivi s'ouvre aussi quand aucune image n'est sélectionnée",
       "date": "2026-12-09",
-      "sha256": "decf71b9b9f67440031c0b378701f08aaef6ded911a86722beff9820f5668ef3",
-      "size": 208055095
+      "sha256": "95e909a93cb4ff4b89ce2f8f4f2c07bc99806b9e3d8108aba006cb064edc26bc",
+      "size": 211450035
     },
     "equipe": {
-      "version": "1.5.2.2",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.2/ProductImagesStudio-1.5.2.2.dmg",
-      "notes": "Images Icecat en haute résolution : toutes les images, plus seulement la principale\nAu lancement d'une recherche, choisis où ranger les images : une bibliothèque, une nouvelle bibliothèque à nommer, ou la reprise du lot arrêté\nRelancer la recherche fait une recherche complète en meilleure qualité : une image brute moins nette est remplacée (ou gardée, au choix), une image traitée n'est jamais touchée\nLogo processeur : même taille à l'écran, que l'image soit en largeur ou en hauteur",
+      "version": "1.5.2.3",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.3/ProductImagesStudio-1.5.2.3.dmg",
+      "notes": "Relancer la recherche : l'avancement s'affiche directement dans l'en-tête du produit (en attente, en cours, résultat), et les nouvelles images clignotent à leur arrivée\nDétourage, logo, recadrage… : chaque image montre où elle en est (en cours, faite)\nLe suivi s'ouvre aussi quand aucune image n'est sélectionnée",
       "date": "2026-12-09",
-      "sha256": "decf71b9b9f67440031c0b378701f08aaef6ded911a86722beff9820f5668ef3",
-      "size": 208055095
+      "sha256": "95e909a93cb4ff4b89ce2f8f4f2c07bc99806b9e3d8108aba006cb064edc26bc",
+      "size": 211450035
     }
   },
   "history": [
+    {
+      "version": "1.5.2.3",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.3/ProductImagesStudio-1.5.2.3.dmg",
+      "notes": "Relancer la recherche : l'avancement s'affiche directement dans l'en-tête du produit (en attente, en cours, résultat), et les nouvelles images clignotent à leur arrivée\nDétourage, logo, recadrage… : chaque image montre où elle en est (en cours, faite)\nLe suivi s'ouvre aussi quand aucune image n'est sélectionnée",
+      "date": "2026-12-09",
+      "sha256": "95e909a93cb4ff4b89ce2f8f4f2c07bc99806b9e3d8108aba006cb064edc26bc",
+      "size": 211450035
+    },
     {
       "version": "1.5.2.2",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.2/ProductImagesStudio-1.5.2.2.dmg",
