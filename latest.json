@@ -2,12 +2,12 @@
   "app": "Images Produits",
   "channels": {
     "test": {
-      "version": "1.5.4",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4/ProductImagesStudio-1.5.4.dmg",
-      "notes": "Infos produit modifiables dans la Bibliothèque : EAN, autres EAN, marque, nom, référence fabricant, type, mots-clés, page produit\nRelancer la recherche : les infos s'affichent avant de relancer ; si l'EAN ne donne rien, recherche par marque + référence fabricant, autres EAN et page produit\nFichier Excel du lot : colonnes facultatives Réf. fabricant, Autres EAN, Mots-clés, Page produit\nTablettes reconnues, montage face + dos aussi pour les tablettes\nMontage face + dos : les images sont détourées avant l'assemblage, plus de blanc autour de l'appareil\nRepli IA et images glissées du Finder : IA au choix (la même que la recherche ou une autre, ex. Ollama), avec un test de lecture d'image\nBarre des menus : icône toujours visible avec dernier lot, serveur, images du jour, mise à jour ; masquable tout de suite dans Réglages",
+      "version": "1.5.4.1",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4.1/ProductImagesStudio-1.5.4.1.dmg",
+      "notes": "Montage face + dos : la face avant est détourée avec ISNet, même quand l'image est recadrée au ras de l'appareil\nCase « Détourer la face avant » dans le panneau du montage (cochée par défaut)",
       "date": "2026-12-10",
-      "sha256": "46f8a6e329803cd1af437eadea3403c7d4811527ebd6eaf97ff925860a5ec315",
-      "size": 221991142
+      "sha256": "a72e76ef9af58e6c1646ff4175bea6d8465d53a436d70a68a04c50842390e957",
+      "size": 220421084
     },
     "equipe": {
       "version": "1.5.4",
@@ -19,6 +19,15 @@
     }
   },
   "history": [
+    {
+      "version": "1.5.4.1",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4.1/ProductImagesStudio-1.5.4.1.dmg",
+      "notes": "Montage face + dos : la face avant est détourée avec ISNet, même quand l'image est recadrée au ras de l'appareil\nCase « Détourer la face avant » dans le panneau du montage (cochée par défaut)",
+      "date": "2026-12-10",
+      "sha256": "a72e76ef9af58e6c1646ff4175bea6d8465d53a436d70a68a04c50842390e957",
+      "size": 220421084,
+      "test": true
+    },
     {
       "version": "1.5.4",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4/ProductImagesStudio-1.5.4.dmg",
