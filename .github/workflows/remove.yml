@@ -1,0 +1,27 @@
+name: "App Mac : retirer une version"
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version à retirer (ex. 1.4.2)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      V: ${{ inputs.version }}
+    steps:
+      - name: Retirer
+        run: |
+          V="${V#v}"
+          TEAM="$(gh api "repos/${{ github.repository }}/contents/latest.json" --jq .content | base64 -d | python3 -c 'import sys,json;print(json.load(sys.stdin)["channels"]["equipe"]["version"])')"
+          if [ "$V" = "$TEAM" ]; then echo "::error::$V est la version actuelle de l'équipe : refusé."; exit 1; fi
+          gh release delete "v$V" --repo "${{ github.repository }}" --cleanup-tag --yes
+          echo "Version $V retirée (elle reste grisée dans l'historique)."

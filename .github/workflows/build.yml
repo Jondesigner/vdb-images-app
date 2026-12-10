@@ -1,0 +1,149 @@
+# Compile l'app Mac (Apple Silicon) à partir du code PRIVÉ (Jondesigner/product-image-search) et la publie ici.
+# Ce dépôt est public : GitHub y offre les machines de compilation. Le code n'y est jamais stocké :
+# il est lu au moment de compiler avec le secret SOURCE_TOKEN (jeton en lecture seule, ce dépôt-là seulement).
+#   - canal « test »   : seuls les Mac réglés sur le canal Test voient la mise à jour
+#   - canal « equipe » : toute l'équipe la voit
+#   - publish décoché  : compile et teste seulement (vérification d'une branche)
+name: "App Mac : compiler et publier"
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Numéro de version (ex. 1.5.3)"
+        required: true
+      channel:
+        description: "Pour qui ?"
+        type: choice
+        options: [test, equipe]
+        default: test
+      notes:
+        description: "Quoi de neuf (une ligne par nouveauté, séparées par ' | ')"
+        required: false
+        default: ""
+      publish:
+        description: "Publier (décocher = juste compiler pour vérifier)"
+        type: boolean
+        default: true
+      ref:
+        description: "Branche du code à compiler"
+        required: false
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-mac
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: macos-26          # Apple Silicon (arm64)
+    timeout-minutes: 60
+    env:
+      APP_VERSION: ${{ inputs.version }}
+      SOURCE_REPO: Jondesigner/product-image-search
+    defaults:
+      run:
+        working-directory: src
+    steps:
+      - name: Code de l'app (dépôt privé, lecture seule)
+        uses: actions/checkout@v7
+        with:
+          repository: Jondesigner/product-image-search
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: src/requirements*.txt
+
+      - name: Dépendances
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-mac.txt
+
+      - name: Version et services en ligne
+        env:
+          RELAY_URL: ${{ secrets.RELAY_URL }}
+          RELAY_APP_TOKEN: ${{ secrets.RELAY_APP_TOKEN }}
+        run: |
+          if [ -z "$RELAY_URL" ] || [ -z "$RELAY_APP_TOKEN" ]; then echo "::warning::RELAY_URL ou RELAY_APP_TOKEN manquant : le bouton « Donner un avis » ne marchera pas dans cette version"; fi
+          python - <<'PY'
+          import os, re, pathlib
+          p = pathlib.Path("processing/version.py"); s = p.read_text()
+          s = re.sub(r'^VERSION = ".*"$', f'VERSION = "{os.environ["APP_VERSION"].lstrip("v")}"', s, flags=re.M)
+          s = s.replace('os.environ.get("VDB_RELAY_URL", "")', repr(os.environ.get("RELAY_URL", "")))
+          s = s.replace('os.environ.get("VDB_RELAY_TOKEN", "")', repr(os.environ.get("RELAY_APP_TOKEN", "")))
+          p.write_text(s)
+          PY
+          grep -n "^VERSION" processing/version.py
+
+      - name: Tests
+        env:
+          VDB_NO_KEYCHAIN: "1"
+          VDB_DATA_DIR: ${{ runner.temp }}/vdb-data
+        run: python selftest.py
+
+      - name: Compiler l'app
+        run: pyinstaller desktop/images_produits.spec --noconfirm --clean
+
+      - name: Vérifier l'app compilée
+        run: |
+          APP="dist/Product Images Studio.app/Contents/MacOS/Product Images Studio"
+          "$APP" --selftest
+          python -c "from PIL import Image, ImageDraw; im=Image.new('RGB',(400,300),'white'); ImageDraw.Draw(im).rectangle((120,80,280,220),fill=(30,30,30)); im.save('t_in.png')"
+          VDB_DATA_DIR="$RUNNER_TEMP/vdb" "$APP" --detour-worker t_in.png isnet-general-use t_out.png
+          python -c "from PIL import Image; im=Image.open('t_out.png'); a=im.getchannel('A'); print('détourage', im.size, im.mode, a.getextrema()); assert a.getextrema()==(0,255)"
+          codesign --force --deep --sign - "dist/Product Images Studio.app"
+          du -sh "dist/Product Images Studio.app"
+
+      - name: Créer le DMG
+        run: |
+          V="${APP_VERSION#v}"
+          mkdir -p dmg && cp -R "dist/Product Images Studio.app" dmg/ && ln -s /Applications dmg/Applications
+          hdiutil create -volname "Product Images Studio $V" -srcfolder dmg -ov -format UDZO "ProductImagesStudio-$V.dmg"
+          echo "DMG=$PWD/ProductImagesStudio-$V.dmg" >> "$GITHUB_ENV"
+
+      - name: Échéance du jeton de lecture du code
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          EXP="$(gh api -i "repos/$SOURCE_REPO" 2>/dev/null | tr -d '\r' | sed -n 's/^[Gg]ithub-[Aa]uthentication-[Tt]oken-[Ee]xpiration: //p')"
+          if [ -z "$EXP" ]; then echo "SOURCE_TOKEN : pas de date d'expiration annoncée"; exit 0; fi
+          LEFT=$(( ( $(date -j -f "%Y-%m-%d %H:%M:%S %Z" "$EXP" +%s 2>/dev/null || date -d "$EXP" +%s) - $(date +%s) ) / 86400 ))
+          echo "SOURCE_TOKEN expire le $EXP ($LEFT jours)"
+          if [ "$LEFT" -lt 30 ]; then echo "::warning::SOURCE_TOKEN expire dans $LEFT jours ($EXP) : le renouveler"; fi
+
+      - name: Publier (release + latest.json de ce dépôt)
+        if: ${{ inputs.publish }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOTES: ${{ inputs.notes }}
+          CHANNEL: ${{ inputs.channel }}
+          PUBLIC_REPO: ${{ github.repository }}
+        run: |
+          V="${APP_VERSION#v}"
+          NOTES_TXT="$(printf '%s' "$NOTES" | sed 's/ *| */\n/g')"
+          # un numéro de version ne sert qu'une fois (sinon les Mac qui l'ont déjà ne voient pas la correction)
+          if gh release view "v$V" --repo "$PUBLIC_REPO" >/dev/null 2>&1 || grep -q "\"$V\"" <(gh api "repos/$PUBLIC_REPO/contents/latest.json" --jq .content | base64 -d); then
+            echo "::error::La version $V a déjà été publiée : choisis un nouveau numéro (ex. $V.1 ou la suivante)."; exit 1
+          fi
+          gh release create "v$V" "$DMG" --repo "$PUBLIC_REPO" --title "Product Images Studio $V" \
+            --notes "$NOTES_TXT" $([ "$CHANNEL" = test ] && echo --prerelease)
+          URL="https://github.com/$PUBLIC_REPO/releases/download/v$V/$(basename "$DMG")"
+          git clone "https://x-access-token:$GH_TOKEN@github.com/$PUBLIC_REPO.git" "$RUNNER_TEMP/public"
+          SHA="$(shasum -a 256 "$DMG" | cut -d' ' -f1)"; SIZE="$(stat -f%z "$DMG")"
+          python publication/set_channel.py "$RUNNER_TEMP/public/latest.json" "$CHANNEL" "$V" "$URL" "$NOTES_TXT" "$SHA" "$SIZE"
+          cp publication/site/index.html "$RUNNER_TEMP/public/index.html"
+          cd "$RUNNER_TEMP/public"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.json index.html
+          git commit -m "Version $V sur le canal $CHANNEL"
+          git push

@@ -1,0 +1,47 @@
+# Tests d'une branche du code privé : selftest + parcours de l'interface dans WebKit (moteur de l'app Mac).
+# Lancé avant chaque fusion ; ne publie rien.
+name: "Tests : selftest et interface WebKit"
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branche du code à tester"
+        required: true
+        default: main
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: src
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Jondesigner/product-image-search
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: src/requirements*.txt
+      - name: Dépendances
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt playwright
+          python -m playwright install --with-deps webkit
+      - name: Selftest
+        env:
+          VDB_NO_KEYCHAIN: "1"
+          VDB_DATA_DIR: ${{ runner.temp }}/vdb-data
+        run: python selftest.py
+      - name: Parcourir l'app dans WebKit
+        run: python tests/ui_smoke.py webkit

@@ -1,0 +1,38 @@
+name: "App Mac : publier pour l'équipe"
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version à publier pour l'équipe (ex. 1.5.3)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Jondesigner/product-image-search
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+          persist-credentials: false
+          sparse-checkout: publication
+      - name: Canal équipe
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ inputs.version }}
+        run: |
+          python3 src/publication/set_channel.py latest.json promote "$V"
+          cp src/publication/site/index.html index.html
+          gh release edit "v${V#v}" --repo "${{ github.repository }}" --prerelease=false --latest
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.json index.html
+          git commit -m "Version ${V#v} publiée pour l'équipe"
+          git push
