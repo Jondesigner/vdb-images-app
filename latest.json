@@ -2,12 +2,12 @@
   "app": "Images Produits",
   "channels": {
     "test": {
-      "version": "1.5.2.3",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.3/ProductImagesStudio-1.5.2.3.dmg",
-      "notes": "Relancer la recherche : l'avancement s'affiche directement dans l'en-tête du produit (en attente, en cours, résultat), et les nouvelles images clignotent à leur arrivée\nDétourage, logo, recadrage… : chaque image montre où elle en est (en cours, faite)\nLe suivi s'ouvre aussi quand aucune image n'est sélectionnée",
-      "date": "2026-12-09",
-      "sha256": "95e909a93cb4ff4b89ce2f8f4f2c07bc99806b9e3d8108aba006cb064edc26bc",
-      "size": 211450035
+      "version": "1.5.3",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.3/ProductImagesStudio-1.5.3.dmg",
+      "notes": "Glisse des images depuis le Finder dans la Bibliothèque : elles arrivent exactement là où tu les lâches, les suivantes se décalent et sont renommées\nEn bas de la Bibliothèque : créer un nouveau produit (Codic, EAN facultatif) ou un nouveau dossier en y lâchant des images\nPhotos HEIC, AVIF et GIF converties automatiquement\nOption : classement par l'IA des images ajoutées (Réglages)",
+      "date": "2026-12-10",
+      "sha256": "90e977f8cb2217f801bd00fe7e67c4a51eb3ee99720a7f17d7f48a00c1672580",
+      "size": 221553153
     },
     "equipe": {
       "version": "1.5.2.3",
@@ -19,6 +19,15 @@
     }
   },
   "history": [
+    {
+      "version": "1.5.3",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.3/ProductImagesStudio-1.5.3.dmg",
+      "notes": "Glisse des images depuis le Finder dans la Bibliothèque : elles arrivent exactement là où tu les lâches, les suivantes se décalent et sont renommées\nEn bas de la Bibliothèque : créer un nouveau produit (Codic, EAN facultatif) ou un nouveau dossier en y lâchant des images\nPhotos HEIC, AVIF et GIF converties automatiquement\nOption : classement par l'IA des images ajoutées (Réglages)",
+      "date": "2026-12-10",
+      "sha256": "90e977f8cb2217f801bd00fe7e67c4a51eb3ee99720a7f17d7f48a00c1672580",
+      "size": 221553153,
+      "test": true
+    },
     {
       "version": "1.5.2.3",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.2.3/ProductImagesStudio-1.5.2.3.dmg",
