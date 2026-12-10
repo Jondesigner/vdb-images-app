@@ -10,12 +10,12 @@
       "size": 222992323
     },
     "equipe": {
-      "version": "1.5.3",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.3/ProductImagesStudio-1.5.3.dmg",
-      "notes": "Glisse des images depuis le Finder dans la Bibliothèque : elles arrivent exactement là où tu les lâches, les suivantes se décalent et sont renommées\nEn bas de la Bibliothèque : créer un nouveau produit (Codic, EAN facultatif) ou un nouveau dossier en y lâchant des images\nPhotos HEIC, AVIF et GIF converties automatiquement\nOption : classement par l'IA des images ajoutées (Réglages)",
+      "version": "1.5.3.1",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.3.1/ProductImagesStudio-1.5.3.1.dmg",
+      "notes": "Glisse des images de la Bibliothèque vers le Finder (une ou toute la sélection) : elles y sont copiées\nPremier lancement simplifié : 3 accès à renseigner (Icecat, Serper, IA au choix), le reste est réglé d'office\nUn rappel s'affiche sur l'accueil tant qu'un accès manque\nCorrection : la fenêtre du premier lancement défile sur les petits écrans",
       "date": "2026-12-10",
-      "sha256": "90e977f8cb2217f801bd00fe7e67c4a51eb3ee99720a7f17d7f48a00c1672580",
-      "size": 221553153
+      "sha256": "5eb20fd16dc58ebb4905629bf9e89f1387486c51bd8e819f613c427713c5ec4c",
+      "size": 222992323
     }
   },
   "history": [
@@ -25,8 +25,7 @@
       "notes": "Glisse des images de la Bibliothèque vers le Finder (une ou toute la sélection) : elles y sont copiées\nPremier lancement simplifié : 3 accès à renseigner (Icecat, Serper, IA au choix), le reste est réglé d'office\nUn rappel s'affiche sur l'accueil tant qu'un accès manque\nCorrection : la fenêtre du premier lancement défile sur les petits écrans",
       "date": "2026-12-10",
       "sha256": "5eb20fd16dc58ebb4905629bf9e89f1387486c51bd8e819f613c427713c5ec4c",
-      "size": 222992323,
-      "test": true
+      "size": 222992323
     },
     {
       "version": "1.5.3",
