@@ -10,12 +10,12 @@
       "size": 214185383
     },
     "equipe": {
-      "version": "1.5.4",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4/ProductImagesStudio-1.5.4.dmg",
-      "notes": "Infos produit modifiables dans la Bibliothèque : EAN, autres EAN, marque, nom, référence fabricant, type, mots-clés, page produit\nRelancer la recherche : les infos s'affichent avant de relancer ; si l'EAN ne donne rien, recherche par marque + référence fabricant, autres EAN et page produit\nFichier Excel du lot : colonnes facultatives Réf. fabricant, Autres EAN, Mots-clés, Page produit\nTablettes reconnues, montage face + dos aussi pour les tablettes\nMontage face + dos : les images sont détourées avant l'assemblage, plus de blanc autour de l'appareil\nRepli IA et images glissées du Finder : IA au choix (la même que la recherche ou une autre, ex. Ollama), avec un test de lecture d'image\nBarre des menus : icône toujours visible avec dernier lot, serveur, images du jour, mise à jour ; masquable tout de suite dans Réglages",
-      "date": "2026-12-10",
-      "sha256": "46f8a6e329803cd1af437eadea3403c7d4811527ebd6eaf97ff925860a5ec315",
-      "size": 221991142
+      "version": "1.5.4.2",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4.2/ProductImagesStudio-1.5.4.2.dmg",
+      "notes": "Montage face + dos : la face avant est toujours redétourée avec ISNet, même si elle a déjà été détourée (par exemple un détourage Photoshop qui a laissé du blanc)\nCase « Détourer la face avant (ISNet) » en bas du panneau du montage, cochée par défaut",
+      "date": "2026-12-11",
+      "sha256": "2a39c8063d7fe6ac305de7ad0887031a8c8a98e0a75da13375f59ede9d608b33",
+      "size": 214185383
     }
   },
   "history": [
@@ -23,10 +23,9 @@
       "version": "1.5.4.2",
       "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4.2/ProductImagesStudio-1.5.4.2.dmg",
       "notes": "Montage face + dos : la face avant est toujours redétourée avec ISNet, même si elle a déjà été détourée (par exemple un détourage Photoshop qui a laissé du blanc)\nCase « Détourer la face avant (ISNet) » en bas du panneau du montage, cochée par défaut",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "sha256": "2a39c8063d7fe6ac305de7ad0887031a8c8a98e0a75da13375f59ede9d608b33",
-      "size": 214185383,
-      "test": true
+      "size": 214185383
     },
     {
       "version": "1.5.4.1",
