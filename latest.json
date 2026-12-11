@@ -10,12 +10,12 @@
       "size": 212413983
     },
     "equipe": {
-      "version": "1.5.4.2",
-      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4.2/ProductImagesStudio-1.5.4.2.dmg",
-      "notes": "Montage face + dos : la face avant est toujours redétourée avec ISNet, même si elle a déjà été détourée (par exemple un détourage Photoshop qui a laissé du blanc)\nCase « Détourer la face avant (ISNet) » en bas du panneau du montage, cochée par défaut",
+      "version": "1.5.4.3",
+      "url": "https://github.com/Jondesigner/vdb-images-app/releases/download/v1.5.4.3/ProductImagesStudio-1.5.4.3.dmg",
+      "notes": "Relancer la recherche : plus de panneau à droite, la progression s'affiche dans l'en-tête du produit et dans une petite carte en bas à droite, puis le résultat avec un bouton Détail et un X pour fermer\nRésultat d'un traitement : le X ferme aussi le panneau de droite quand aucune image n'est sélectionnée",
       "date": "2026-12-11",
-      "sha256": "2a39c8063d7fe6ac305de7ad0887031a8c8a98e0a75da13375f59ede9d608b33",
-      "size": 214185383
+      "sha256": "b5ebae1475222144a18d85a22527b2a621fe117441ea39dca78a0b2cddc478c4",
+      "size": 212413983
     }
   },
   "history": [
@@ -25,8 +25,7 @@
       "notes": "Relancer la recherche : plus de panneau à droite, la progression s'affiche dans l'en-tête du produit et dans une petite carte en bas à droite, puis le résultat avec un bouton Détail et un X pour fermer\nRésultat d'un traitement : le X ferme aussi le panneau de droite quand aucune image n'est sélectionnée",
       "date": "2026-12-11",
       "sha256": "b5ebae1475222144a18d85a22527b2a621fe117441ea39dca78a0b2cddc478c4",
-      "size": 212413983,
-      "test": true
+      "size": 212413983
     },
     {
       "version": "1.5.4.2",
